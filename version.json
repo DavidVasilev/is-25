@@ -1,0 +1,11 @@
+{
+    "version":  "0.1.0",
+    "build_id":  "20261219-002",
+    "protocol_version":  1,
+    "minimum_version":  "0.1.0",
+    "download_url":  "https://github.com/DavidVasilev/is-25/releases/download/v0.1.0/MoyaOtchizna-Setup-20261219-002.exe",
+    "sha256":  "45f08f4f87d78cb77d8d81e0ebb00521476f240f5f8f345dfb7db1faa324c445",
+    "android":  null,
+    "mandatory":  true,
+    "release_notes":  "Первая закрытая тестовая сборка Windows"
+}
