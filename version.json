@@ -5,7 +5,10 @@
     "minimum_version":  "0.1.0",
     "download_url":  "https://github.com/DavidVasilev/is-25/releases/download/v0.1.0/MoyaOtchizna-Setup-20261219-002.exe",
     "sha256":  "45f08f4f87d78cb77d8d81e0ebb00521476f240f5f8f345dfb7db1faa324c445",
-    "android":  null,
+    "android":  {
+                    "download_url":  "https://github.com/DavidVasilev/is-25/releases/download/v0.1.0/MoyaOtchizna-Android-20261219-002.apk",
+                    "sha256":  "ba2118b4a168946994ee8ff112ebc8496f0585524a591ac32aa9507b9ebe9fdc"
+                },
     "mandatory":  true,
     "release_notes":  "Первая закрытая тестовая сборка Windows"
 }
