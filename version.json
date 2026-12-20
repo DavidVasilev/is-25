@@ -4,11 +4,11 @@
     "protocol_version":  1,
     "minimum_version":  "0.1.0",
     "download_url":  "https://github.com/DavidVasilev/is-25/releases/download/v0.1.0/MoyaOtchizna-Setup-20261219-002.exe",
-    "sha256":  "45f08f4f87d78cb77d8d81e0ebb00521476f240f5f8f345dfb7db1faa324c445",
+    "sha256":  "da7f0aff2081fa20324a69f5ca7b36fa3231e9608d3e3907e8d3bc7dda25fe6c",
     "android":  {
                     "download_url":  "https://github.com/DavidVasilev/is-25/releases/download/v0.1.0/MoyaOtchizna-Android-20261219-002.apk",
-                    "sha256":  "ba2118b4a168946994ee8ff112ebc8496f0585524a591ac32aa9507b9ebe9fdc"
+                    "sha256":  "c8a3eedb04473b287d686b81ae4bf1baef15e744c528a9aede5e6bfb7e4ddef8"
                 },
     "mandatory":  true,
-    "release_notes":  "Первая закрытая тестовая сборка Windows"
+    "release_notes":  "Обновление клиента для Windows и Android от 21 декабря 2026 года."
 }
