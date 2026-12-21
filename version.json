@@ -6,8 +6,8 @@
   "download_url": "https://github.com/DavidVasilev/is-25/releases/download/v0.1.1/MoyaOtchizna-Setup-20261221-002-PC-Fix.exe",
   "sha256": "61f38fbee7f0bb8dbab1a3fd0f5d3deba58a426709210c0a5e950ebe571d4e98",
   "android": {
-    "download_url": "https://github.com/DavidVasilev/is-25/releases/download/v0.1.1/MoyaOtchizna-Android-20261221-002.apk",
-    "sha256": "fcc9743b30eed7729004b7122f6d750b38bbd4cae9f0f37182311109de18d175"
+    "download_url": "https://github.com/DavidVasilev/is-25/releases/download/v0.1.1/MoyaOtchizna-Android-20261221-002-Android-Fix.apk",
+    "sha256": "35b370e5c5ef54bcf117d959d24181169a7f8faee9e53f944bc68a5392b38d5b"
   },
   "mandatory": true,
   "release_notes": "Обновление города, транспорта, Android, сетевого входа, продуктовых магазинов и игровых механик."
