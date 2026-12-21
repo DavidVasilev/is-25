@@ -1,14 +1,14 @@
 {
-    "version":  "0.1.0",
-    "build_id":  "20261219-002",
+    "version":  "0.1.1",
+    "build_id":  "20261221-002",
     "protocol_version":  1,
-    "minimum_version":  "0.1.0",
-    "download_url":  "https://github.com/DavidVasilev/is-25/releases/download/v0.1.0/MoyaOtchizna-Setup-20261219-002.exe",
-    "sha256":  "da7f0aff2081fa20324a69f5ca7b36fa3231e9608d3e3907e8d3bc7dda25fe6c",
+    "minimum_version":  "0.1.1",
+    "download_url":  "https://github.com/DavidVasilev/is-25/releases/download/v0.1.1/MoyaOtchizna-Setup-20261221-002.exe",
+    "sha256":  "8f42b4f736fe5e02db622a1a58f7e7e4e50dc72d72c5c8dd0581c8a864fd6a2f",
     "android":  {
-                    "download_url":  "https://github.com/DavidVasilev/is-25/releases/download/v0.1.0/MoyaOtchizna-Android-20261219-002.apk",
-                    "sha256":  "c8a3eedb04473b287d686b81ae4bf1baef15e744c528a9aede5e6bfb7e4ddef8"
+                    "download_url":  "https://github.com/DavidVasilev/is-25/releases/download/v0.1.1/MoyaOtchizna-Android-20261221-002.apk",
+                    "sha256":  "fcc9743b30eed7729004b7122f6d750b38bbd4cae9f0f37182311109de18d175"
                 },
     "mandatory":  true,
-    "release_notes":  "Обновление клиента для Windows и Android от 21 декабря 2026 года."
+    "release_notes":  "Обновление города, транспорта, Android, сетевого входа, продуктовых магазинов и игровых механик."
 }
